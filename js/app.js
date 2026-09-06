@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
         window.location.href = 'index.html';
       } else if (href.startsWith('/')) {
         const clean = href.substring(1).replace(/\/$/, '');
-        window.location.href = clean ? `${clean}.html` : 'index.html';
+        window.location.href = !clean ? 'index.html' : (clean.endsWith('.html') ? clean : `${clean}.html`);
       } else {
         window.location.href = href.endsWith('.html') ? href : `${href}.html`;
       }
@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (isLocalDev) {
       const segments = window.location.pathname.split('/').filter(Boolean);
-      const knownPages = ['about', 'courses', 'why-hedzo', 'faqs', 'contact', 'about.html', 'courses.html', 'why-hedzo.html', 'faqs.html', 'contact.html', 'index.html'];
+      const knownPages = ['about', 'courses', 'why-hedzo', 'faqs', 'contact', 'privacy-policy', 'terms-and-conditions', 'about.html', 'courses.html', 'why-hedzo.html', 'faqs.html', 'contact.html', 'privacy-policy.html', 'terms-and-conditions.html', 'index.html'];
       let prefix = '';
       if (segments.length > 0 && !knownPages.includes(segments[0])) {
         prefix = `/${segments[0]}`;
@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (href.startsWith('/')) {
         e.preventDefault();
         const routeName = href.substring(1).replace(/\/$/, '');
-        const targetFile = routeName ? `${routeName}.html` : 'index.html';
+        const targetFile = routeName ? (routeName.endsWith('.html') ? routeName : `${routeName}.html`) : 'index.html';
         window.location.href = `${prefix}/${targetFile}`;
       }
     }

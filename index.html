@@ -89,18 +89,18 @@
 
   <!-- Google Ads Contact Conversion Tracking -->
   <script>
-  function gtag_report_conversion(url) {
-    var callback = function () {
-      if (typeof(url) != 'undefined') {
-        window.location = url;
-      }
-    };
-    gtag('event', 'conversion', {
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof (url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
         'send_to': 'AW-18402641365/_skOCIvKk-scENWLiMdE',
         'event_callback': callback
-    });
-    return false;
-  }
+      });
+      return false;
+    }
   </script>
 
 
@@ -135,16 +135,18 @@
           <ul class="nav-links-desktop">
             <li><a href="/" class="nav-link-custom active">Home</a></li>
             <li><a href="/about" class="nav-link-custom">About</a></li>
-            <li><a href="/courses" class="nav-link-custom">Courses</a></li>
+            <li><a href="/courses.html" class="nav-link-custom">Courses</a></li>
             <li><a href="/why-hedzo" class="nav-link-custom">Why Hedzo</a></li>
             <li><a href="/faqs" class="nav-link-custom">FAQs</a></li>
-            <li><a href="/contact" class="nav-link-custom" onclick="return gtag_report_conversion('/contact')">Contact</a></li>
+            <li><a href="/contact" class="nav-link-custom"
+                onclick="return gtag_report_conversion('/contact')">Contact</a></li>
           </ul>
 
           <div class="navbar-action-buttons">
             <!-- Always-visible Call Button (Desktop + Mobile) -->
             <a href="tel:+917075802907" class="navbar-call-btn" id="navCallBtn"
-              title="Call Hedzo Trading Academy: +91 7075802907" aria-label="Call +91 7075802907" onclick="return gtag_report_conversion('tel:+917075802907')">
+              title="Call Hedzo Trading Academy: +91 7075802907" aria-label="Call +91 7075802907"
+              onclick="return gtag_report_conversion('tel:+917075802907')">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
                 stroke-linecap="round" stroke-linejoin="round" class="call-icon">
                 <path
@@ -158,7 +160,8 @@
             <!-- 🟢 BOOK DEMO Button: Visible on DESKTOP navbar ONLY (hidden on mobile navbar) -->
             <a href="https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20book%20a%20free%20demo%20class%20at%20Hedzo%20Trading%20Academy."
               target="_blank" rel="noopener noreferrer" class="btn-navbar-book-demo d-none d-lg-inline-flex"
-              id="navBookDemoBtn" aria-label="Book Free Demo Class on WhatsApp" onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20book%20a%20free%20demo%20class%20at%20Hedzo%20Trading%20Academy.')">
+              id="navBookDemoBtn" aria-label="Book Free Demo Class on WhatsApp"
+              onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20book%20a%20free%20demo%20class%20at%20Hedzo%20Trading%20Academy.')">
               <span>BOOK DEMO</span>
             </a>
 
@@ -181,14 +184,16 @@
       <ul class="mobile-nav-list">
         <li><a href="/" class="mobile-nav-link active"><span>Home</span> <span>&rarr;</span></a></li>
         <li><a href="/about" class="mobile-nav-link"><span>About Us</span> <span>&rarr;</span></a></li>
-        <li><a href="/courses" class="mobile-nav-link"><span>Courses</span> <span>&rarr;</span></a></li>
+        <li><a href="/courses.html" class="mobile-nav-link"><span>Courses</span> <span>&rarr;</span></a></li>
         <li><a href="/why-hedzo" class="mobile-nav-link"><span>Why Hedzo</span> <span>&rarr;</span></a></li>
         <li><a href="/faqs" class="mobile-nav-link"><span>FAQs</span> <span>&rarr;</span></a></li>
-        <li><a href="/contact" class="mobile-nav-link" onclick="return gtag_report_conversion('/contact')"><span>Contact Us</span> <span>&rarr;</span></a></li>
+        <li><a href="/contact" class="mobile-nav-link" onclick="return gtag_report_conversion('/contact')"><span>Contact
+              Us</span> <span>&rarr;</span></a></li>
       </ul>
       <a href="https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20book%20a%20free%20demo%20class%20at%20Hedzo%20Trading%20Academy."
         target="_blank" rel="noopener noreferrer" class="btn-navbar-book-demo w-100 justify-content-center"
-        id="mobileDrawerBookDemoBtn" aria-label="Book Free Demo Class on WhatsApp" onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20book%20a%20free%20demo%20class%20at%20Hedzo%20Trading%20Academy.')">
+        id="mobileDrawerBookDemoBtn" aria-label="Book Free Demo Class on WhatsApp"
+        onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20book%20a%20free%20demo%20class%20at%20Hedzo%20Trading%20Academy.')">
         <span>BOOK DEMO</span>
       </a>
     </div>
@@ -210,15 +215,14 @@
 
               <!-- Hero Main Title (H1) -->
               <h1 class="hero-title reveal-on-scroll" data-aos="fade-up" data-aos-duration="700">
-                <span class="title-white">LEARN TRADING WITH</span><br>
-                <span class="title-neon">HEDZO TRADING ACADEMY</span>
+                <span class="title-white">LEARN FINANCIAL MARKETS</span><br>
+                <span class="title-neon">WITH HEDZO</span>
               </h1>
 
               <!-- Hero Supporting Subtitle -->
               <p class="hero-subtitle reveal-on-scroll" data-aos="fade-up" data-aos-duration="700" data-aos-delay="100">
-                Hedzo Trading Academy provides structured stock market education and trading courses designed to help
-                learners understand financial markets, technical analysis, Smart Money Concepts (SMC), and disciplined risk
-                management.
+                Learn technical analysis, market structure, risk management, and other financial market concepts
+                through structured education.
               </p>
 
               <!-- Markets Covered Pills -->
@@ -234,17 +238,18 @@
               <!-- Hero Action Buttons -->
               <div class="hero-cta-group reveal-on-scroll" data-aos="fade-up" data-aos-duration="700"
                 data-aos-delay="200">
-                <a href="/courses" class="btn-hero-primary">
-                  <span>EXPLORE HEDZO TRADING COURSES</span>
+                <a href="/courses.html" class="btn-hero-primary">
+                  <span>EXPLORE COURSES</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
                     stroke-linecap="round" stroke-linejoin="round">
                     <line x1="5" y1="12" x2="19" y2="12"></line>
                     <polyline points="12 5 19 12 12 19"></polyline>
                   </svg>
                 </a>
-                <a href="https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20learn%20trading%20with%20Hedzo%20Trading%20Academy."
-                  target="_blank" rel="noopener noreferrer" class="btn-hero-secondary" onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20learn%20trading%20with%20Hedzo%20Trading%20Academy.')">
-                  <span>LEARN TRADING WITH HEDZO</span>
+                <a href="https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20learn%20financial%20market%20concepts%20with%20Hedzo%20Trading%20Academy."
+                  target="_blank" rel="noopener noreferrer" class="btn-hero-secondary"
+                  onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20learn%20financial%20market%20concepts%20with%20Hedzo%20Trading%20Academy.')">
+                  <span>LEARN FINANCIAL MARKETS</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     stroke-linecap="round" stroke-linejoin="round">
                     <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
@@ -322,7 +327,8 @@
                     <div class="p-3 rounded-3"
                       style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);">
                       <div class="fw-bold mb-1" style="color: var(--accent-neon);">Experienced Mentors</div>
-                      <div class="small" style="color: var(--text-muted);">Real-world market experience in structured stock
+                      <div class="small" style="color: var(--text-muted);">Real-world market experience in structured
+                        stock
                         market trading education.</div>
                     </div>
                   </div>
@@ -337,7 +343,7 @@
                   <div class="col-12 col-md-4">
                     <div class="p-3 rounded-3"
                       style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);">
-                      <div class="fw-bold mb-1" style="color: var(--accent-neon);">Lifetime Hedzo Support</div>
+                      <div class="fw-bold mb-1" style="color: var(--accent-neon);">Hedzo Support</div>
                       <div class="small" style="color: var(--text-muted);">Ongoing community access, market recaps &amp;
                         trading education resources.</div>
                     </div>
@@ -356,7 +362,7 @@
             <span class="section-badge-pill">STRUCTURED TRADING EDUCATION</span>
             <h2 class="section-main-heading">HOW YOU LEARN WITH HEDZO</h2>
             <p class="section-sub-desc">Your step-by-step roadmap from beginner trading fundamentals to advanced market
-              mastery with Hedzo Stock Market Education.</p>
+              concepts with Hedzo Stock Market Education.</p>
           </div>
 
           <div class="row g-4">
@@ -366,7 +372,7 @@
                 <div class="step-num-badge">01</div>
                 <h3 class="step-title">Enquire &amp; Book Demo</h3>
                 <p class="step-desc">Schedule an initial interactive session with Hedzo Trading Academy mentors to
-                  understand your learning goals and risk tolerance.</p>
+                  understand your learning goals and course requirements.</p>
               </div>
             </div>
             <div class="col-12 col-md-6 col-lg-3 reveal-on-scroll" data-aos="fade-up" data-aos-duration="600"
@@ -382,8 +388,8 @@
               data-aos-delay="300">
               <div class="step-card">
                 <div class="step-num-badge">03</div>
-                <h3 class="step-title">Master Technical Analysis &amp; SMC</h3>
-                <p class="step-desc">Learn price action strategies, institutional order flow, technical analysis, and
+                <h3 class="step-title">Learn Technical Analysis &amp; SMC</h3>
+                <p class="step-desc">Learn price action concepts, market order flow concepts, technical analysis, and
                   risk management from experienced Hedzo educators.</p>
               </div>
             </div>
@@ -391,162 +397,111 @@
               data-aos-delay="400">
               <div class="step-card">
                 <div class="step-num-badge">04</div>
-                <h3 class="step-title">Trade with Discipline</h3>
-                <p class="step-desc">Apply your financial market education with continuous Hedzo mentor guidance, strict
-                  risk controls, and community support.</p>
+                <h3 class="step-title">Build Market Analysis Skills</h3>
+                <p class="step-desc">Apply your financial market education with continuous Hedzo mentor guidance, risk-management concepts, and community support.</p>
               </div>
             </div>
-          </div>
-        </div>
-      </section> <!-- Section 4: Academy Curriculum / Courses -->
-      <section class="academy-section" id="coursesSection">
-        <div class="container">
-          <div class="section-label-center reveal-on-scroll" data-aos="fade-up" data-aos-duration="650">
-            <span class="section-badge-pill">TRADING COURSES BY HEDZO</span>
-            <h2 class="section-main-heading">HEDZO TRADING EDUCATION CURRICULUM</h2>
-            <p class="section-sub-desc">Explore comprehensive stock market courses covering beginner trading
-              fundamentals, technical analysis, Smart Money Concepts (SMC), and risk management.</p>
-          </div>
-
-          <div class="courses-wrapper reveal-on-scroll" data-aos="fade-up" data-aos-duration="700" data-aos-delay="100">
-            <!-- Module Switcher Tabs -->
-            <div class="module-tab-buttons">
-              <button class="module-tab-btn active" data-module="1">
-                <span>Module 1: Market Structure &amp; Order Flow</span>
-              </button>
-              <button class="module-tab-btn" data-module="2">
-                <span>Module 2: SMC &amp; Technical Analysis</span>
-              </button>
-              <button class="module-tab-btn" data-module="3">
-                <span>Module 3: Futures &amp; Options Strategies</span>
-              </button>
-              <button class="module-tab-btn" data-module="4">
-                <span>Module 4: Risk &amp; Trading Psychology</span>
-              </button>
-            </div>
-
-            <!-- Tab Content Pane 1 -->
-            <div class="module-content-pane active" id="modulePane1">
-              <div class="module-card-display">
-                <span class="module-badge">MODULE 01 &bull; BEGINNER TRADING COURSE</span>
-                <h3 class="module-title">Market Structure &amp; Fundamental Analysis</h3>
-                <div class="module-bullets-grid">
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Understanding Stock Market Cycles, Expansion, Contraction &amp; Trend Shifts
-                    </p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Break of Structure (BOS) and Change of Character (CHOCH) Technical Analysis
-                    </p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">High-Timeframe vs Low-Timeframe Alignment for Precision</p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Institutional Order Flow Mapping &amp; Premium/Discount Zones</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Tab Content Pane 2 -->
-            <div class="module-content-pane" id="modulePane2" style="display: none;">
-              <div class="module-card-display">
-                <span class="module-badge">MODULE 02 &bull; ADVANCED TRADING EDUCATION</span>
-                <h3 class="module-title">Smart Money Concepts &amp; Technical Analysis</h3>
-                <div class="module-bullets-grid">
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Bank Order Blocks (OB) &amp; Institutional Refinements</p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Fair Value Gaps (FVG) and Imbalance Fill Mechanics</p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Liquidity Sweeps, Equal Highs/Lows, and Retail Traps</p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Multi-Timeframe Entry Confirmation Trading Strategies</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Tab Content Pane 3 -->
-            <div class="module-content-pane" id="modulePane3" style="display: none;">
-              <div class="module-card-display">
-                <span class="module-badge">MODULE 03 &bull; DERIVATIVES EDUCATION</span>
-                <h3 class="module-title">Futures &amp; Options Stock Market Trading Course</h3>
-                <div class="module-bullets-grid">
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Option Greeks (Delta, Theta, Gamma, Vega) &amp; Payoff Analysis</p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Directional Options Buying &amp; Non-Directional Hedging Strategies</p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Open Interest (OI) Decoding &amp; Institutional Position Tracking</p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Risk-Defined Spreads for Volatile Financial Market Days</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Tab Content Pane 4 -->
-            <div class="module-content-pane" id="modulePane4" style="display: none;">
-              <div class="module-card-display">
-                <span class="module-badge">MODULE 04 &bull; RISK MANAGEMENT &amp; PSYCHOLOGY</span>
-                <h3 class="module-title">Risk Management &amp; Financial Market Psychology</h3>
-                <div class="module-bullets-grid">
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Position Sizing Formulas &amp; Maximum Drawdown Rules</p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Managing FOMO, Revenge Trading &amp; Emotional Discipline</p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Building a Written Professional Trading Business Plan</p>
-                  </div>
-                  <div class="module-bullet-item">
-                    <div class="bullet-icon">&#10003;</div>
-                    <p class="bullet-text">Trade Journaling &amp; Performance Metrics Optimization</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
           </div>
         </div>
       </section>
 
-      <!-- Section 5: SMC vs Retail Comparison -->
-      <section class="academy-section" id="smcVsRetail">
+      <!-- Section 4: What You Will Learn (Educational Curriculum) -->
+      <section class="academy-section" id="curriculumSection">
         <div class="container">
           <div class="section-label-center reveal-on-scroll" data-aos="fade-up" data-aos-duration="650">
-            <span class="section-badge-pill">HEDZO TRADING ADVANTAGE</span>
-            <h2 class="section-main-heading">WHY LEARN TRADING WITH HEDZO?</h2>
-            <p class="section-sub-desc">Discover how Hedzo Financial Market Education teaches real institutional order
-              flow and technical analysis over lagging retail indicators.</p>
+            <span class="section-badge-pill">EDUCATIONAL CURRICULUM</span>
+            <h2 class="section-main-heading">WHAT YOU WILL LEARN</h2>
+            <p class="section-sub-desc">Explore the 4 core modules covered in Hedzo Trading Academy's structured education programs.</p>
           </div>
 
-          <div class="row g-4">
-            <!-- Traditional Retail -->
+          <!-- 4-Box Educational Curriculum Grid -->
+          <div class="row g-4 justify-content-center">
+            
+            <!-- Module 1 -->
+            <div class="col-12 col-md-6 col-lg-3 reveal-on-scroll" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+              <div class="step-card h-100 p-4 rounded-4" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08);">
+                <div class="step-num-badge mb-3" style="background: rgba(0, 229, 255, 0.1); color: var(--accent-neon); width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 12px; font-weight: 700;">01</div>
+                <h3 class="h5 text-white mb-2" style="font-family: 'Outfit', sans-serif;">Module 1: Market Fundamentals &amp; Chart Reading</h3>
+                <p class="small mb-0" style="color: #94a3b8; line-height: 1.6;">
+                  Introduction to equity &amp; financial markets, reading candlestick charts, understanding order types, and mapping market cycles.
+                </p>
+              </div>
+            </div>
+
+            <!-- Module 2 -->
+            <div class="col-12 col-md-6 col-lg-3 reveal-on-scroll" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+              <div class="step-card h-100 p-4 rounded-4" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08);">
+                <div class="step-num-badge mb-3" style="background: rgba(0, 229, 255, 0.1); color: var(--accent-neon); width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 12px; font-weight: 700;">02</div>
+                <h3 class="h5 text-white mb-2" style="font-family: 'Outfit', sans-serif;">Module 2: Price Action &amp; Trend Analysis</h3>
+                <p class="small mb-0" style="color: #94a3b8; line-height: 1.6;">
+                  Analyzing support &amp; resistance zones, market structure shifts, trendlines, and technical chart patterns for directional market bias.
+                </p>
+              </div>
+            </div>
+
+            <!-- Module 3 -->
+            <div class="col-12 col-md-6 col-lg-3 reveal-on-scroll" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+              <div class="step-card h-100 p-4 rounded-4" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08);">
+                <div class="step-num-badge mb-3" style="background: rgba(0, 229, 255, 0.1); color: var(--accent-neon); width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 12px; font-weight: 700;">03</div>
+                <h3 class="h5 text-white mb-2" style="font-family: 'Outfit', sans-serif;">Module 3: Strict Risk Management &amp; Position Sizing</h3>
+                <p class="small mb-0" style="color: #94a3b8; line-height: 1.6;">
+                  Calculated risk-to-reward ratios, position sizing rules, capital preservation concepts, and mandatory stop-loss placement.
+                </p>
+              </div>
+            </div>
+
+            <!-- Module 4 -->
+            <div class="col-12 col-md-6 col-lg-3 reveal-on-scroll" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+              <div class="step-card h-100 p-4 rounded-4" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08);">
+                <div class="step-num-badge mb-3" style="background: rgba(0, 229, 255, 0.1); color: var(--accent-neon); width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; border-radius: 12px; font-weight: 700;">04</div>
+                <h3 class="h5 text-white mb-2" style="font-family: 'Outfit', sans-serif;">Module 4: Trading Psychology &amp; Emotional Discipline</h3>
+                <p class="small mb-0" style="color: #94a3b8; line-height: 1.6;">
+                  Overcoming emotional biases, managing fear &amp; greed, following structured rule-based execution, and maintaining trading journals.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Compliant Slogans Highlight Bar -->
+          <div class="row g-3 mt-4">
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="p-3 text-center rounded-3" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);">
+                <span class="small fw-bold" style="color: var(--accent-neon); letter-spacing: 0.5px;">PRICE ACTION &amp; MARKET STRUCTURE</span>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="p-3 text-center rounded-3" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);">
+                <span class="small fw-bold" style="color: var(--accent-neon); letter-spacing: 0.5px;">RISK MANAGEMENT &amp; RISK-REWARD CONCEPTS</span>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="p-3 text-center rounded-3" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);">
+                <span class="small fw-bold" style="color: var(--accent-neon); letter-spacing: 0.5px;">DERIVATIVES &amp; HEDGING CONCEPTS (EDUCATIONAL)</span>
+              </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="p-3 text-center rounded-3" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06);">
+                <span class="small fw-bold" style="color: var(--accent-neon); letter-spacing: 0.5px;">TECHNICAL ANALYSIS &amp; CHART PATTERNS</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- Section 5: SMC vs Retail Comparison -->
+      <section class="smc-section" id="smcSection">
+        <div class="container">
+          <div class="section-label-center reveal-on-scroll" data-aos="fade-up" data-aos-duration="650">
+            <span class="section-badge-pill">SMART MONEY CONCEPTS</span>
+            <h2 class="section-main-heading">WHAT IS SMART MONEY CONCEPTS (SMC)?</h2>
+            <p class="section-sub-desc">Discover how Hedzo Financial Market Education teaches market structure, price action, liquidity concepts, and risk management.</p>
+          </div>
+
+          <div class="row g-4 justify-content-center">
+            <!-- Basic Retail Analysis -->
             <div class="col-12 col-md-6 reveal-on-scroll" data-aos="fade-right" data-aos-duration="700"
               data-aos-delay="100">
               <div class="comparison-card comparison-card-retail">
@@ -554,30 +509,29 @@
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
                     stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"></circle>
-                    <line x1="15" y1="9" x2="9" y2="15"></line>
-                    <line x1="9" y1="9" x2="15" y2="15"></line>
+                    <line x1="12" y1="8" x2="12" y2="12"></line>
+                    <line x1="12" y1="16" x2="12.01" y2="16"></line>
                   </svg>
-                  <span>Traditional Retail Methods</span>
+                  <span>Basic Technical Analysis</span>
                 </h3>
                 <ul class="comparison-list">
                   <li class="comparison-item comparison-item-retail">
-                    <span>&times; Outdated indicators (RSI, MACD, Moving Averages) that lag behind price action.</span>
+                    <span>&bull; Standard trendline analysis and basic technical indicators.</span>
                   </li>
                   <li class="comparison-item comparison-item-retail">
-                    <span>&times; Predictable Support &amp; Resistance levels that often get swept by institutional
-                      volume.</span>
+                    <span>&bull; Basic support and resistance zone mapping.</span>
                   </li>
                   <li class="comparison-item comparison-item-retail">
-                    <span>&times; Frequent stop-outs caused by entering into retail liquidity traps.</span>
+                    <span>&bull; Chart pattern analysis for market directional bias.</span>
                   </li>
                   <li class="comparison-item comparison-item-retail">
-                    <span>&times; Unclear risk-to-reward ratios leading to inconsistent long-term growth.</span>
+                    <span>&bull; Basic risk management and stop-loss principles.</span>
                   </li>
                 </ul>
               </div>
             </div>
 
-            <!-- Hedzo Institutional SMC -->
+            <!-- Hedzo SMC Education -->
             <div class="col-12 col-md-6 reveal-on-scroll" data-aos="fade-left" data-aos-duration="700"
               data-aos-delay="200">
               <div class="comparison-card comparison-card-smc">
@@ -591,10 +545,10 @@
                 </h3>
                 <ul class="comparison-list">
                   <li class="comparison-item comparison-item-smc">
-                    <span>&#10003; Chart analysis of institutional order flow and bank order blocks.</span>
+                    <span>&#10003; Chart analysis of market order flow concepts and market structure.</span>
                   </li>
                   <li class="comparison-item comparison-item-smc">
-                    <span>&#10003; Entry analysis based on liquidity sweeps and fair value gaps.</span>
+                    <span>&#10003; Study liquidity concepts and fair value gaps through chart examples.</span>
                   </li>
                   <li class="comparison-item comparison-item-smc">
                     <span>&#10003; Disciplined risk-to-reward principles with defined stop losses.</span>
@@ -609,14 +563,14 @@
         </div>
       </section>
 
-      <!-- Section 6: Why Choose Hedzo Comparison Matrix -->
+      <!-- Section 6: Why Choose Hedzo Feature Matrix -->
       <section class="academy-section" id="whyHedzoSection">
         <div class="container">
           <div class="section-label-center reveal-on-scroll" data-aos="fade-up" data-aos-duration="650">
-            <span class="section-badge-pill">THE HEDZO DIFFERENCE</span>
-            <h2 class="section-main-heading">WHY CHOOSE HEDZO TRADING ACADEMY?</h2>
-            <p class="section-sub-desc">Compare what makes Hedzo Trading Academy the preferred choice for stock market
-              education and live mentorship.</p>
+            <span class="section-badge-pill">THE HEDZO APPROACH</span>
+            <h2 class="section-main-heading">WHY LEARNERS CHOOSE HEDZO</h2>
+            <p class="section-sub-desc">Explore the key educational features and learning structure of Hedzo Trading
+              Academy.</p>
           </div>
 
           <div class="matrix-card-wrapper reveal-on-scroll" data-aos="zoom-in-up" data-aos-duration="750"
@@ -626,41 +580,38 @@
                 <thead>
                   <tr>
                     <th>Feature / Aspect</th>
-                    <th class="cell-other text-center">Other Generic Institutes</th>
-                    <th class="cell-hedzo text-center">Hedzo Trading Academy</th>
+                    <th class="cell-other text-center">Learning Focus</th>
+                    <th class="cell-hedzo text-center">Hedzo Program Feature</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td><strong>Curriculum Focus</strong></td>
-                    <td class="cell-other"><span class="icon-cross">&times;</span> Basic lagging indicators &amp;
-                      generic patterns</td>
-                    <td class="cell-hedzo"><span class="icon-check">&#10003;</span> Institutional Order Flow &amp; Smart
+                    <td class="cell-other">Market Structure &amp; Technical Analysis</td>
+                    <td class="cell-hedzo"><span class="icon-check">&#10003;</span> Market Order Flow Concepts &amp; Smart
                       Money Concepts</td>
                   </tr>
                   <tr>
                     <td><strong>Training Methodology</strong></td>
-                    <td class="cell-other"><span class="icon-cross">&times;</span> Static recorded lectures only</td>
-                    <td class="cell-hedzo"><span class="icon-check">&#10003;</span> Live market practical analysis &amp;
-                      handheld desk guidance</td>
+                    <td class="cell-other">Practical Market Analysis</td>
+                    <td class="cell-hedzo"><span class="icon-check">&#10003;</span> Live educational sessions with
+                      interactive chart walkthroughs</td>
                   </tr>
                   <tr>
                     <td><strong>Risk Management Plan</strong></td>
-                    <td class="cell-other"><span class="icon-cross">&times;</span> Vague theory without mathematical
-                      rules</td>
-                    <td class="cell-hedzo"><span class="icon-check">&#10003;</span> Strict position sizing model &amp;
-                      3-month guided roadmap</td>
+                    <td class="cell-other">Risk Management Concepts</td>
+                    <td class="cell-hedzo"><span class="icon-check">&#10003;</span> Position sizing and risk-management concepts.</td>
                   </tr>
                   <tr>
-                    <td><strong>Post-Course Support</strong></td>
-                    <td class="cell-other"><span class="icon-cross">&times;</span> Limited or no community access</td>
-                    <td class="cell-hedzo"><span class="icon-check">&#10003;</span> Lifetime trading community access
-                      &amp; daily market recaps</td>
+                    <td><strong>Learning Resources</strong></td>
+                    <td class="cell-other">Ongoing Educational Support</td>
+                    <td class="cell-hedzo"><span class="icon-check">&#10003;</span> Access to student discussion community
+                      &amp; market recaps</td>
                   </tr>
                   <tr>
                     <td><strong>Mentorship Model</strong></td>
-                    <td class="cell-other"><span class="icon-cross">&times;</span> One-way generic webinars</td>
-                    <td class="cell-hedzo"><span class="icon-check">&#10003;</span> Dedicated Hedzo mentors with live
+                    <td class="cell-other">Interactive Instructor Guidance</td>
+                    <td class="cell-hedzo"><span class="icon-check">&#10003;</span> Dedicated Hedzo educators with live
                       Q&amp;A and chart reviews</td>
                   </tr>
                 </tbody>
@@ -710,7 +661,8 @@
                 </ul>
 
                 <a href="https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Hedzo%20Offline%20Classroom%20Batch."
-                  target="_blank" rel="noopener noreferrer" class="btn-hero-primary program-btn-cta" onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Hedzo%20Offline%20Classroom%20Batch.')">
+                  target="_blank" rel="noopener noreferrer" class="btn-hero-primary program-btn-cta"
+                  onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Hedzo%20Offline%20Classroom%20Batch.')">
                   <span>ENQUIRE ABOUT HEDZO OFFLINE COURSE</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
                     stroke-linecap="round" stroke-linejoin="round">
@@ -750,7 +702,8 @@
                 </ul>
 
                 <a href="https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Hedzo%20Live%20Online%20Batch."
-                  target="_blank" rel="noopener noreferrer" class="btn-hero-secondary program-btn-cta" onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Hedzo%20Live%20Online%20Batch.')">
+                  target="_blank" rel="noopener noreferrer" class="btn-hero-secondary program-btn-cta"
+                  onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Hedzo%20Live%20Online%20Batch.')">
                   <span>ENQUIRE ABOUT HEDZO ONLINE COURSE</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
                     stroke-linecap="round" stroke-linejoin="round">
@@ -790,14 +743,16 @@
                   </div>
                   <h3 class="card-title-custom">Email Hedzo</h3>
                   <a href="mailto:hedzoacademy@gmail.com" class="card-content-link"
-                    title="Send an email to Hedzo Trading Academy" onclick="return gtag_report_conversion('mailto:hedzoacademy@gmail.com')">
+                    title="Send an email to Hedzo Trading Academy"
+                    onclick="return gtag_report_conversion('mailto:hedzoacademy@gmail.com')">
                     hedzoacademy@gmail.com
                   </a>
                   <p class="card-subtext">Drop us a line anytime. Our Hedzo team will get back to you promptly.
                   </p>
                 </div>
                 <div class="card-actions-wrapper">
-                  <a href="mailto:hedzoacademy@gmail.com" class="btn-card-action" onclick="return gtag_report_conversion('mailto:hedzoacademy@gmail.com')">
+                  <a href="mailto:hedzoacademy@gmail.com" class="btn-card-action"
+                    onclick="return gtag_report_conversion('mailto:hedzoacademy@gmail.com')">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                       stroke-linecap="round" stroke-linejoin="round">
                       <line x1="22" y1="2" x2="11" y2="13"></line>
@@ -832,14 +787,16 @@
                     </svg>
                   </div>
                   <h3 class="card-title-custom">Phone &amp; WhatsApp</h3>
-                  <a href="tel:+917075802907" class="card-content-link" title="Call Hedzo Trading Academy" onclick="return gtag_report_conversion('tel:+917075802907')">
+                  <a href="tel:+917075802907" class="card-content-link" title="Call Hedzo Trading Academy"
+                    onclick="return gtag_report_conversion('tel:+917075802907')">
                     +91 7075802907
                   </a>
                   <p class="card-subtext">Call our Hedzo academy desk or connect directly with our mentors on WhatsApp.
                   </p>
                 </div>
                 <div class="card-actions-wrapper">
-                  <a href="tel:+917075802907" class="btn-card-action" onclick="return gtag_report_conversion('tel:+917075802907')">
+                  <a href="tel:+917075802907" class="btn-card-action"
+                    onclick="return gtag_report_conversion('tel:+917075802907')">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                       stroke-linecap="round" stroke-linejoin="round">
                       <path
@@ -849,7 +806,8 @@
                     <span>Call Now</span>
                   </a>
                   <a href="https://wa.me/917075802907" target="_blank" rel="noopener noreferrer"
-                    class="btn-card-action btn-whatsapp" title="Chat with Hedzo on WhatsApp" onclick="return gtag_report_conversion('https://wa.me/917075802907')">
+                    class="btn-card-action btn-whatsapp" title="Chat with Hedzo on WhatsApp"
+                    onclick="return gtag_report_conversion('https://wa.me/917075802907')">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                       stroke-linecap="round" stroke-linejoin="round">
                       <path
@@ -858,9 +816,8 @@
                     </svg>
                     <span>WhatsApp</span>
                   </a>
-                  <a href="https://www.instagram.com/hedzo.trading.academy?igsi=MXUzdnVzanM0ZXdyYg=="
-                    target="_blank" rel="noopener noreferrer" class="btn-card-action btn-instagram"
-                    title="Follow Hedzo on Instagram">
+                  <a href="https://www.instagram.com/hedzo.trading.academy?igsi=MXUzdnVzanM0ZXdyYg==" target="_blank"
+                    rel="noopener noreferrer" class="btn-card-action btn-instagram" title="Follow Hedzo on Instagram">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                       stroke-linecap="round" stroke-linejoin="round">
                       <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -999,10 +956,13 @@
             <ul class="footer-link-list">
               <li class="footer-link-item"><a href="/">Home</a></li>
               <li class="footer-link-item"><a href="/about">About Hedzo</a></li>
-              <li class="footer-link-item"><a href="/courses">Hedzo Courses</a></li>
+              <li class="footer-link-item"><a href="/courses.html">Hedzo Courses</a></li>
               <li class="footer-link-item"><a href="/why-hedzo">Why Hedzo</a></li>
               <li class="footer-link-item"><a href="/faqs">FAQs</a></li>
-              <li class="footer-link-item"><a href="/contact" onclick="return gtag_report_conversion('/contact')">Contact Hedzo</a></li>
+              <li class="footer-link-item"><a href="/privacy-policy.html">Privacy Policy</a></li>
+              <li class="footer-link-item"><a href="/terms-and-conditions.html">Terms &amp; Conditions</a></li>
+              <li class="footer-link-item"><a href="/contact"
+                  onclick="return gtag_report_conversion('/contact')">Contact Hedzo</a></li>
             </ul>
           </div>
 
@@ -1010,11 +970,11 @@
           <div class="col-6 col-md-3 col-lg-3">
             <div class="footer-col-heading">Hedzo Education</div>
             <ul class="footer-link-list">
-              <li class="footer-link-item"><a href="/courses">Stock Market Trading Course</a></li>
-              <li class="footer-link-item"><a href="/courses">Smart Money Concepts (SMC)</a></li>
-              <li class="footer-link-item"><a href="/courses">Technical Analysis Masterclass</a></li>
-              <li class="footer-link-item"><a href="/courses">Futures &amp; Options Strategies</a></li>
-              <li class="footer-link-item"><a href="/courses">Financial Market Risk Management</a></li>
+              <li class="footer-link-item"><a href="/courses.html">Stock Market Trading Course</a></li>
+              <li class="footer-link-item"><a href="/courses.html">Smart Money Concepts (SMC)</a></li>
+              <li class="footer-link-item"><a href="/courses.html">Technical Analysis &amp; SMC</a></li>
+              <li class="footer-link-item"><a href="/courses.html">Derivatives &amp; Hedging Concepts (Educational)</a></li>
+              <li class="footer-link-item"><a href="/courses.html">Financial Market Risk Management</a></li>
             </ul>
           </div>
 
@@ -1023,7 +983,8 @@
             <div class="footer-col-heading">Contact &amp; Socials</div>
             <ul class="footer-link-list">
               <li class="footer-link-item">
-                <a href="tel:+917075802907" class="d-inline-flex align-items-center gap-2" onclick="return gtag_report_conversion('tel:+917075802907')">
+                <a href="tel:+917075802907" class="d-inline-flex align-items-center gap-2"
+                  onclick="return gtag_report_conversion('tel:+917075802907')">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
                     stroke-linecap="round" stroke-linejoin="round">
                     <path
@@ -1034,14 +995,16 @@
                 </a>
               </li>
               <li class="footer-link-item">
-                <a href="mailto:hedzoacademy@gmail.com" onclick="return gtag_report_conversion('mailto:hedzoacademy@gmail.com')">hedzoacademy@gmail.com</a>
+                <a href="mailto:hedzoacademy@gmail.com"
+                  onclick="return gtag_report_conversion('mailto:hedzoacademy@gmail.com')">hedzoacademy@gmail.com</a>
               </li>
               <li class="footer-link-item">
-                <a href="https://wa.me/917075802907" target="_blank" rel="noopener noreferrer" onclick="return gtag_report_conversion('https://wa.me/917075802907')">WhatsApp Course Enquiries</a>
+                <a href="https://wa.me/917075802907" target="_blank" rel="noopener noreferrer"
+                  onclick="return gtag_report_conversion('https://wa.me/917075802907')">WhatsApp Course Enquiries</a>
               </li>
               <li class="footer-link-item">
-                <a href="https://www.instagram.com/hedzo.trading.academy?igsi=MXUzdnVzanM0ZXdyYg=="
-                  target="_blank" rel="noopener noreferrer">Instagram: @hedzo.trading.academy</a>
+                <a href="https://www.instagram.com/hedzo.trading.academy?igsi=MXUzdnVzanM0ZXdyYg==" target="_blank"
+                  rel="noopener noreferrer">Instagram: @hedzo.trading.academy</a>
               </li>
               <li class="footer-link-item">
                 <a href="https://share.google/PA1BuHLwv5aj3FNFn" target="_blank" rel="noopener noreferrer">Hedzo on
@@ -1051,12 +1014,9 @@
           </div>
         </div>
 
-        <!-- Educational Disclaimer Box -->
+        <!-- High-Visibility SEBI Compliance Risk Disclaimer Box -->
         <div class="disclaimer-box">
-          <strong>Educational Disclaimer:</strong> Hedzo Trading Academy provides stock market education, technical
-          analysis training, and risk management concepts strictly for educational purposes. Hedzo does not offer
-          guaranteed returns, fixed income claims, stock tips, or SEBI-registered advisory services. Trading in
-          financial markets involves risk to capital.
+          <strong>Disclaimer:</strong> Hedzo Trading Academy is strictly an educational training institute and is NOT a SEBI-registered Investment Advisor, Research Analyst, or Portfolio Manager. We do NOT provide stock tips, trade signals, or guaranteed returns. Trading in Equities, Futures &amp; Options involves substantial risk of capital loss. All educational material is strictly for learning purposes.
         </div>
 
         <div class="text-center pt-3 border-top border-secondary border-opacity-25">

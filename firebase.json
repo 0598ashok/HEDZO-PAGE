@@ -22,6 +22,14 @@
       {
         "source": "/contact",
         "destination": "/contact.html"
+      },
+      {
+        "source": "/privacy-policy",
+        "destination": "/privacy-policy.html"
+      },
+      {
+        "source": "/terms-and-conditions",
+        "destination": "/terms-and-conditions.html"
       }
     ],
     "headers": [
@@ -60,7 +68,7 @@
         ]
       },
       {
-        "source": "@(courses|about|why-hedzo|faqs|contact|index)",
+        "source": "@(courses|about|why-hedzo|faqs|contact|privacy-policy|terms-and-conditions|index)",
         "headers": [
           {
             "key": "Cache-Control",
