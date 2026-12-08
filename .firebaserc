@@ -1,5 +1,7 @@
 {
   "projects": {
     "default": "hedzo-ceaf6"
-  }
+  },
+  "targets": {},
+  "etags": {}
 }
