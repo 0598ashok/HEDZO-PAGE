@@ -13,6 +13,7 @@
   const ctx = canvas.getContext('2d');
   let width, height, dpr;
   let animationFrameId;
+  let resizeFrameId;
 
   // Configuration
   const config = {
@@ -36,7 +37,7 @@
   let trendPhase = 0;
 
   function resize() {
-    dpr = window.devicePixelRatio || 1;
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
     width = window.innerWidth;
     height = window.innerHeight;
 
@@ -45,7 +46,7 @@
     canvas.style.width = width + 'px';
     canvas.style.height = height + 'px';
 
-    ctx.scale(dpr, dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     initCandles();
     initParticles();
   }
@@ -289,7 +290,13 @@
   }
 
   // Event Listeners
-  window.addEventListener('resize', resize);
+  window.addEventListener('resize', function () {
+    if (resizeFrameId) return;
+    resizeFrameId = requestAnimationFrame(function () {
+      resizeFrameId = 0;
+      resize();
+    });
+  });
   
   window.addEventListener('mousemove', function (e) {
     mouse.targetX = e.clientX;

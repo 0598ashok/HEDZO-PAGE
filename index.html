@@ -40,6 +40,8 @@
   <!-- Google Fonts: Outfit, Inter, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://unpkg.com">
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
@@ -52,7 +54,7 @@
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 
   <!-- Custom Design System Stylesheet -->
-  <link rel="stylesheet" href="css/style.css?v=2.1">
+  <link rel="stylesheet" href="css/style.css?v=2.2">
 
   <!-- Structured Data JSON-LD (EducationalOrganization & Course) -->
   <script type="application/ld+json">
@@ -128,15 +130,15 @@
       <div class="container">
         <div class="d-flex align-items-center justify-content-between">
           <a href="/" class="navbar-brand-wrapper" aria-label="Hedzo Trading Academy Home">
-            <img src="https://hedzo.co.in/assets/logo/Hedzo.png" alt="Hedzo Trading Academy Logo" class="brand-logo-img"
-              onerror="this.onerror=null; this.src='assets/Hedzo.png';">
+            <img src="assets/Hedzo.png" alt="Hedzo Trading Academy Logo" class="brand-logo-img" fetchpriority="high"
+              decoding="async">
           </a>
 
           <!-- Desktop Links -->
           <ul class="nav-links-desktop">
             <li><a href="/" class="nav-link-custom active">Home</a></li>
             <li><a href="/about" class="nav-link-custom">About</a></li>
-            <li><a href="/courses.html" class="nav-link-custom">Courses</a></li>
+            <li><a href="/courses.html" class="nav-link-custom">Classroom Training</a></li>
             <li><a href="/why-hedzo" class="nav-link-custom">Why Hedzo</a></li>
             <li><a href="/faqs" class="nav-link-custom">FAQs</a></li>
             <li><a href="/contact" class="nav-link-custom"
@@ -185,7 +187,7 @@
       <ul class="mobile-nav-list">
         <li><a href="/" class="mobile-nav-link active"><span>Home</span> <span>&rarr;</span></a></li>
         <li><a href="/about" class="mobile-nav-link"><span>About Us</span> <span>&rarr;</span></a></li>
-        <li><a href="/courses.html" class="mobile-nav-link"><span>Courses</span> <span>&rarr;</span></a></li>
+        <li><a href="/courses.html" class="mobile-nav-link"><span>Classroom Training</span> <span>&rarr;</span></a></li>
         <li><a href="/why-hedzo" class="mobile-nav-link"><span>Why Hedzo</span> <span>&rarr;</span></a></li>
         <li><a href="/faqs" class="mobile-nav-link"><span>FAQs</span> <span>&rarr;</span></a></li>
         <li><a href="/contact" class="mobile-nav-link" onclick="return gtag_report_conversion('/contact')"><span>Contact
@@ -240,7 +242,7 @@
               <div class="hero-cta-group reveal-on-scroll" data-aos="fade-up" data-aos-duration="700"
                 data-aos-delay="200">
                 <a href="/courses.html" class="btn-hero-primary">
-                  <span>EXPLORE COURSES</span>
+                  <span>EXPLORE CLASSROOM TRAINING</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
                     stroke-linecap="round" stroke-linejoin="round">
                     <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -263,9 +265,9 @@
               <div class="notify-section reveal-on-scroll" data-aos="fade-up" data-aos-duration="750"
                 data-aos-delay="250">
                 <div class="notify-card">
-                  <h2 class="notify-heading">ENQUIRE ABOUT HEDZO COURSES &amp; UPCOMING BATCHES</h2>
-                  <p class="notify-subtext">Be the first to receive Hedzo Trading Education syllabus modules, live demo
-                    passes, and batch schedules.</p>
+                  <h2 class="notify-heading">ENQUIRE ABOUT CLASSROOM TRAINING &amp; UPCOMING BATCHES</h2>
+                  <p class="notify-subtext">Get details about Hedzo's classroom training, practical trading concepts,
+                    in-person demo classes, and upcoming batch schedules.</p>
 
                   <div class="notify-form-wrapper">
                     <form id="notifyForm" novalidate>
@@ -380,9 +382,9 @@
               data-aos-delay="200">
               <div class="step-card">
                 <div class="step-num-badge">02</div>
-                <h3 class="step-title">Choose Your Hedzo Course</h3>
-                <p class="step-desc">Select between our Hedzo offline classroom batch in Hyderabad or live interactive
-                  online trading courses.</p>
+                <h3 class="step-title">Join Classroom Training</h3>
+                <p class="step-desc">Learn practical trading concepts in person through Hedzo's offline classroom
+                  batch in Hyderabad.</p>
               </div>
             </div>
             <div class="col-12 col-md-6 col-lg-3 reveal-on-scroll" data-aos="fade-up" data-aos-duration="600"
@@ -626,15 +628,15 @@
       <section class="academy-section" id="programsSection">
         <div class="container">
           <div class="section-label-center reveal-on-scroll" data-aos="fade-up" data-aos-duration="650">
-            <span class="section-badge-pill">HEDZO TRADING COURSES</span>
-            <h2 class="section-main-heading">EXPLORE HEDZO TRADING PROGRAM BATCHES</h2>
-            <p class="section-sub-desc">Select your preferred learning format for stock market trading courses by Hedzo.
-            </p>
+            <span class="section-badge-pill">HEDZO CLASSROOM TRAINING</span>
+            <h2 class="section-main-heading">EXPLORE CLASSROOM TRAINING</h2>
+            <p class="section-sub-desc">Practical trading education, core market concepts, and mentor guidance in
+              Hedzo's in-person Hyderabad classroom.</p>
           </div>
 
           <div class="row g-4 justify-content-center">
             <!-- Program 1: Offline Classroom -->
-            <div class="col-12 col-md-6 col-lg-5 reveal-on-scroll" data-aos="fade-up" data-aos-duration="650"
+            <div class="col-12 col-md-8 col-lg-6 reveal-on-scroll" data-aos="fade-up" data-aos-duration="650"
               data-aos-delay="100">
               <div class="program-card program-card-featured">
                 <span class="program-type-tag tag-offline">HYDERABAD CAMPUS</span>
@@ -664,7 +666,7 @@
                 <a href="https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Hedzo%20Offline%20Classroom%20Batch."
                   target="_blank" rel="noopener noreferrer" class="btn-hero-primary program-btn-cta"
                   onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Hedzo%20Offline%20Classroom%20Batch.')">
-                  <span>ENQUIRE ABOUT HEDZO OFFLINE COURSE</span>
+                  <span>ENQUIRE ABOUT CLASSROOM TRAINING</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
                     stroke-linecap="round" stroke-linejoin="round">
                     <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -674,46 +676,6 @@
               </div>
             </div>
 
-            <!-- Program 2: Online Interactive -->
-            <div class="col-12 col-md-6 col-lg-5 reveal-on-scroll" data-aos="fade-up" data-aos-duration="650"
-              data-aos-delay="200">
-              <div class="program-card">
-                <span class="program-type-tag tag-online">LIVE VIRTUAL CLASSROOM</span>
-                <h3 class="program-title">Hedzo Live Online Batch</h3>
-                <p class="program-subtitle">Interactive remote financial market education with real-time video sessions
-                  and 24/7 recording access.</p>
-
-                <ul class="program-feature-list">
-                  <li class="program-feature-item">
-                    <span class="bullet-icon">&#10003;</span>
-                    <span>Live interactive webinars with real-time screen sharing.</span>
-                  </li>
-                  <li class="program-feature-item">
-                    <span class="bullet-icon">&#10003;</span>
-                    <span>Full HD recorded session backups available for 24/7 revision.</span>
-                  </li>
-                  <li class="program-feature-item">
-                    <span class="bullet-icon">&#10003;</span>
-                    <span>Virtual trading desk with live Q&amp;A chat during sessions.</span>
-                  </li>
-                  <li class="program-feature-item">
-                    <span class="bullet-icon">&#10003;</span>
-                    <span>Lifetime digital community access &amp; daily market breakdown.</span>
-                  </li>
-                </ul>
-
-                <a href="https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Hedzo%20Live%20Online%20Batch."
-                  target="_blank" rel="noopener noreferrer" class="btn-hero-secondary program-btn-cta"
-                  onclick="return gtag_report_conversion('https://wa.me/917075802907?text=Hi%2C%20I%20want%20to%20enquire%20about%20the%20Hedzo%20Live%20Online%20Batch.')">
-                  <span>ENQUIRE ABOUT HEDZO ONLINE COURSE</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -723,8 +685,8 @@
         <div class="container">
           <div class="section-label-center reveal-on-scroll" data-aos="fade-up" data-aos-duration="650">
             <span class="section-badge-pill">CONTACT HEDZO</span>
-            <h2 class="section-main-heading">ENQUIRE ABOUT HEDZO COURSES</h2>
-            <p class="section-sub-desc">Get in touch with Hedzo Trading Academy for course details, batch timings, or
+            <h2 class="section-main-heading">ENQUIRE ABOUT CLASSROOM TRAINING</h2>
+            <p class="section-sub-desc">Get in touch with Hedzo Trading Academy for training details, batch timings, or
               campus visits.</p>
           </div>
 
@@ -955,7 +917,7 @@
             <ul class="footer-link-list">
               <li class="footer-link-item"><a href="/">Home</a></li>
               <li class="footer-link-item"><a href="/about">About Hedzo</a></li>
-              <li class="footer-link-item"><a href="/courses.html">Hedzo Courses</a></li>
+              <li class="footer-link-item"><a href="/courses.html">Classroom Training</a></li>
               <li class="footer-link-item"><a href="/why-hedzo">Why Hedzo</a></li>
               <li class="footer-link-item"><a href="/faqs">FAQs</a></li>
               <li class="footer-link-item"><a href="/privacy-policy.html">Privacy Policy</a></li>
@@ -969,7 +931,7 @@
           <div class="col-6 col-md-3 col-lg-3">
             <div class="footer-col-heading">Hedzo Education</div>
             <ul class="footer-link-list">
-              <li class="footer-link-item"><a href="/courses.html">Stock Market Trading Course</a></li>
+              <li class="footer-link-item"><a href="/courses.html">Practical Trading Education</a></li>
               <li class="footer-link-item"><a href="/courses.html">Smart Money Concepts (SMC)</a></li>
               <li class="footer-link-item"><a href="/courses.html">Technical Analysis &amp; SMC</a></li>
               <li class="footer-link-item"><a href="/courses.html">Derivatives &amp; Hedging Concepts (Educational)</a></li>
@@ -999,7 +961,7 @@
               </li>
               <li class="footer-link-item">
                 <a href="https://wa.me/917075802907" target="_blank" rel="noopener noreferrer"
-                  onclick="return gtag_report_conversion('https://wa.me/917075802907')">WhatsApp Course Enquiries</a>
+                  onclick="return gtag_report_conversion('https://wa.me/917075802907')">Classroom Training Enquiries</a>
               </li>
               <li class="footer-link-item">
                 <a href="https://www.instagram.com/hedzo.trading.academy?igsi=MXUzdnVzanM0ZXdyYg==" target="_blank"
@@ -1032,9 +994,9 @@
   <div id="toastContainer" class="toast-container-custom" aria-live="polite"></div>
 
   <!-- Custom & Library Scripts -->
-  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script src="js/trading-canvas.js?v=2.1"></script>
-  <script src="js/app.js?v=2.1"></script>
+  <script defer src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script defer src="js/trading-canvas.js?v=2.2"></script>
+  <script defer src="js/app.js?v=2.2"></script>
 </body>
 
 </html>
